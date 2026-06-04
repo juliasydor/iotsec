@@ -1,0 +1,7 @@
+# Dependencias do gateway (Raspberry Pi 4) - Python 3.11
+paho-mqtt==2.0.0
+pandas==2.2.*
+numpy>=1.26,<2.0
+joblib>=1.3
+scikit-learn==1.4.*   # necessario para desserializar o modelo treinado
+gpiozero>=2.0         # controle de GPIO (LED RGB + buzzer)
